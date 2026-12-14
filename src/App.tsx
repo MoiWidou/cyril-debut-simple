@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
-import { CONFIG, RSVP } from "./config";
+import { CONFIG, PROGRAM, RSVP } from "./config";
 import Gallery from "./Gallery";
 
 /* ---------- helpers ---------- */
@@ -159,6 +159,16 @@ function SaveTheDate() {
   );
 }
 
+const Program = () => (
+  <section className="section s-program">
+    <Deco kind="motes" n={10}><Floral className="tr" /><Floral className="bl" /></Deco>
+    <h2 className="center">An Evening of Golden Memories</h2><Divider />
+    <ol className="timeline">
+      {PROGRAM.map(([time, what]) => <li key={what}><time>{time}</time><span>{what}</span></li>)}
+    </ol>
+  </section>
+);
+
 /* ---------- RSVP ---------- */
 function Rsvp() {
   const [attending, setAttending] = useState(true);
@@ -269,6 +279,7 @@ export default function App() {
           <Note />
           <SaveTheDate />
           <Gallery decor={<Deco kind="bokeh" n={9} />} divider={<Divider />} />
+          <Program />
           <Rsvp />
           <footer>With love, {CONFIG.firstName} · {CONFIG.motif}</footer>
         </main>

@@ -29,6 +29,14 @@ export const PHOTOS: Photo[] = [
   { src: "/photos/g6.jpg", caption: "With friends", category: "Family & Friends" },
 ];
 
+export const PROGRAM = [
+  ["5:00 PM", "Guest Arrival & Registration"], ["5:30 PM", "Opening Prayer"],
+  ["5:35 PM", "Welcome Remarks"], ["5:45 PM", "Grand Entrance of the Debutant"],
+  ["6:15 PM", "Dinner"], ["7:15 PM", "18 Roses"], ["7:45 PM", "18 Candles"],
+  ["8:15 PM", "18 Bills"], ["8:30 PM", "Special Performances"],
+  ["9:00 PM", "Birthday Celebration"], ["9:45 PM", "Closing Remarks"],
+];
+
 // ✉️ RSVP — guests reply through the form; the endpoint (see api/rsvp.ts) sends the email + text.
 export const RSVP = {
   endpoint: "/api/rsvp",
