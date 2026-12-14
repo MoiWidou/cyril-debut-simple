@@ -245,18 +245,3 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
   .wall-nav{position:absolute;bottom:1rem}.wall-nav.prev{left:calc(50% - 56px)}.wall-nav.next{right:calc(50% - 56px)}
 }
 @media(prefers-reduced-motion:reduce){.wall-item{animation:none!important;opacity:1}}
-/* ---------- simple invitation (shown after the envelope opens) ---------- */
-.invite{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:2rem;overflow:hidden;isolation:isolate;
-  background:radial-gradient(ellipse at 50% 105%,rgba(214,179,106,.6),transparent 62%),radial-gradient(ellipse at 15% 0%,rgba(233,185,156,.45),transparent 55%),linear-gradient(180deg,var(--ivory),var(--beige))}
-.invite>.deco{z-index:-1}
-.invite-copy{position:relative;max-width:760px;padding:clamp(2rem,6vw,4rem) clamp(1.5rem,5vw,3.5rem);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:10px;background:rgba(255,249,239,.72);box-shadow:0 24px 60px rgba(73,55,43,.15)}
-.invite .script{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.1}
-.invite .to{margin-top:.6rem}
-.invite h1{font-size:clamp(2.8rem,10vw,5.6rem);line-height:1;margin:.4rem 0 0}
-.invite .divider{margin-block:1.4rem}
-.invite .when{font-style:italic;color:var(--muted)}
-.invite .bigdate{margin:.2rem auto 0}
-.invite .tag{margin-top:1.8rem}
-.invite-copy>*{opacity:0;animation:invite-in 1s ease forwards;animation-delay:calc(var(--i,0)*.25s + .3s)}
-@keyframes invite-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.invite-copy>*{opacity:1}}
